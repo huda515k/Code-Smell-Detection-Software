@@ -1,0 +1,29 @@
+# Code Smell Detection Configuration
+# Enable or disable specific smell detectors
+
+smells:
+  LongMethod:
+    enabled: true
+    threshold: 30  # Lines of code threshold
+    
+  GodClass:
+    enabled: true
+    method_threshold: 10  # Max methods per class
+    line_threshold: 200   # Max lines per class
+    
+  DuplicatedCode:
+    enabled: true
+    min_block_size: 5     # Minimum lines for duplication detection
+    similarity_threshold: 0.8  # Similarity ratio (0.0-1.0)
+    
+  LargeParameterList:
+    enabled: true
+    threshold: 5          # Max parameters per method
+    
+  MagicNumbers:
+    enabled: true
+    ignore_common: true   # Ignore 0, 1, -1, etc.
+    
+  FeatureEnvy:
+    enabled: true
+    external_call_threshold: 3  # Min external method calls to flag
