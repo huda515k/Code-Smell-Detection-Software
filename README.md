@@ -100,10 +100,6 @@ smells:
    python gui_detector.py
    ```
 
-## 📝 License
-
-This project is developed for educational purposes as part of a software engineering assignment.
-
-## 🤝 Contributing
-
-This is an academic project. For educational use only.
+Made by:
+Huda Nyazee 
+Umer Khalil
